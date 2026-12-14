@@ -1,0 +1,33 @@
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credenciales y claves privadas
+.env
+.env.*
+clave.txt
+*.key
+*.pem
+*.pfx
+*.p12
+
+# Datos operativos y evidencias
+data/
+logs/
+uploads/
+reports/
+*.db
+*.sqlite
+*.sqlite3
+
+# Respaldos y migraciones de datos
+backups/
+respaldos/
+*.tar.gz
+*.zip
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db

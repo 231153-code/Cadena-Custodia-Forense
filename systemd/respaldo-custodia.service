@@ -1,0 +1,8 @@
+[Unit]
+Description=Respaldo automatico de Cadena de Custodia
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/sbin/respaldo-custodia.sh
+UMask=0077

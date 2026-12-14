@@ -1,0 +1,24 @@
+CADENA DE CUSTODIA V6 — actualización consolidada sobre V5
+
+Incluye app.py, database.py, configuración de referencia (NO se instala), pruebas y actualizador.
+En Ubuntu, descomprimir en una carpeta independiente y ejecutar bash ACTUALIZAR_CUSTODIA.sh.
+El actualizador está diseñado para la instalación existente de vboxuser, puerto local 8443 y systemd.
+Conservar el servicio original activo antes de iniciar. No realizar escrituras durante la actualización.
+El actualizador prueba el código, coordina con el bloqueo del respaldo, guarda el código anterior,
+verifica la integridad antes y después, conserva config.py y reinicia el servicio.
+No lee archivos de claves ni cambia Nginx, certificados, auditd, backups o datos de custodia.
+No actualizar Esperanza Viva: el contrato HTTP no cambia.
+
+Cambios: backlog 128, máximo 8 trabajadores simultáneos por servidor (límite elegido para
+la VM de 3.3 GiB), timeout de socket de 30 s, API no arranca sin clave, comparación SQLite
+fila a fila con JSON canónico ya validado, eliminación de inicializaciones redundantes y
+segunda validación completa al devolver un registro nuevo, recuperación SQLite con bloqueo exclusivo.
+Se mantiene verificación completa en cada escritura, fsync, checkpoint, formato JSONL y esquema SQLite.
+La respuesta de registro nuevo refleja el instante de incorporación (historial inicial).
+No se ha añadido un índice nuevo para idempotencia: ya existe UNIQUE(event_id) y la búsqueda
+actual sigue usando los eventos validados. No se usa caché que oculte modificaciones.
+Un fallo entre escritura y checkpoint sigue requiriendo reconciliación autorizada; no se reconstruye
+un checkpoint automáticamente. No se garantiza recuperación automática de una escritura interrumpida.
+19 pruebas unitarias e integración local en Linux/Python 3.13, incluidas 50 escrituras con 20 clientes
+concurrentes y fallo simulado del checkpoint. Rendimiento real en VirtualBox no medido en esta entrega.
+No es una reinstalación completa ni incluye credenciales, datos reales o archivos privados.

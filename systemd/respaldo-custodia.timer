@@ -1,0 +1,10 @@
+[Unit]
+Description=Respaldo diario de Cadena de Custodia
+
+[Timer]
+OnCalendar=*-*-* 02:00:00 America/Lima
+Persistent=true
+Unit=respaldo-custodia.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,15 @@
+[Unit]
+Description=Cadena de Custodia V6
+After=network.target
+[Service]
+Type=simple
+User=vboxuser
+Group=vboxuser
+WorkingDirectory=/home/vboxuser/Descargas/cadena_custodia_actualizado/cadena_custodia
+ExecStart=/usr/local/sbin/iniciar-custodia-migrada.sh
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+[Install]
+WantedBy=multi-user.target

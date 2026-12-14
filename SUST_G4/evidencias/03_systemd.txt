@@ -1,0 +1,14 @@
+EVIDENCIA 03 - SYSTEMD
+Habilitado:
+enabled
+
+Estado:
+● custodia.service - Sistema de Cadena de Custodia Forense
+     Loaded: loaded (/etc/systemd/system/custodia.service; enabled; preset: enabled)
+     Active: active (exited) since Sun 2026-12-13 08:23:04 UTC; 5s ago
+    Process: 1634195 ExecStart=/usr/bin/docker start custodia-app (code=exited, status=0/SUCCESS)
+   Main PID: 1634195 (code=exited, status=0/SUCCESS)
+        CPU: 30ms
+
+Contenedor:
+Estado=running Salud=healthy

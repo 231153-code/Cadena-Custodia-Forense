@@ -1,0 +1,30 @@
+{
+  "operationId": "ccc507b0-7e31-44e6-bf98-8c6541b798be",
+  "data": {
+    "code": "SUST-2026-MFRF5SR9HGPK",
+    "history": [
+      {
+        "createdAt": "2026-12-05T20:08:07.822763",
+        "description": "Seguimiento registrado.",
+        "stateName": "Registrado"
+      },
+      {
+        "createdAt": "2026-12-05T20:08:41.851828",
+        "description": "Revisión de prueba.",
+        "stateName": "En revisión"
+      },
+      {
+        "createdAt": "2026-12-13T02:15:21.867734",
+        "description": "lo recibi",
+        "stateName": "En proceso"
+      },
+      {
+        "createdAt": "2026-12-13T02:27:09.825181",
+        "description": "estamos atendiendo",
+        "stateName": "En atención"
+      }
+    ],
+    "state": "En atención",
+    "title": "Prueba de evaluación heurística Grupo 11"
+  }
+}

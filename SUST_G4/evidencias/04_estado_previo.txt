@@ -1,0 +1,9 @@
+EVIDENCIA 04 - ESTADO PREVIO A PRUEBA DE RECUPERACION
+Sun Dec 13 08:24:57 UTC 2026
+
+enabled
+active
+Estado=running Reinicios=0 Politica=unless-stopped
+
+CONTAINER ID   NAME           CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O         PIDS
+0c08a803792b   custodia-app   0.17%     211.4MiB / 512MiB   41.29%    23.3kB / 21.9kB   1.84MB / 15.5MB   45

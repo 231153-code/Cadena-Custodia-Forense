@@ -1,0 +1,43 @@
+EVIDENCIA 01 - ESTADO ACTUAL DEL SISTEMA
+Sun Dec 13 08:16:42 UTC 2026
+
+===== CONTENEDOR =====
+NAME           IMAGE                        COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+custodia-app   sust-cadena-custodia:local   "java -jar /app/app.…"   app       57 minutes ago   Up 57 minutes (healthy)   127.0.0.1:18080->8080/tcp
+
+===== SALUD =====
+Estado=running Salud=healthy Reinicios=0
+
+===== LIMITES CGROUPS =====
+Memoria=536870912 bytes CPU=500000000 nanocpus
+
+===== RECURSOS EN USO =====
+CONTAINER ID   NAME           CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O         PIDS
+0c08a803792b   custodia-app   0.14%     210.9MiB / 512MiB   41.20%    23.3kB / 21.9kB   1.84MB / 15.4MB   45
+
+===== PROCESO JAVA =====
+UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+10001               1617655             1617629             0                   07:19               ?                   00:00:00            /sbin/docker-init -- java -jar /app/app.jar
+10001               1617705             1617655             1                   07:19               ?                   00:00:35            java -jar /app/app.jar
+
+===== SYSTEMD DOCKER =====
+● docker.service - Docker Application Container Engine
+     Loaded: loaded (/usr/lib/systemd/system/docker.service; enabled; preset: enabled)
+     Active: active (running) since Mon 2026-12-07 21:44:01 UTC; 5 days ago
+TriggeredBy: ● docker.socket
+       Docs: https://docs.docker.com
+   Main PID: 757 (dockerd)
+      Tasks: 67
+     Memory: 104.6M (peak: 191.8M)
+        CPU: 12min 44.602s
+     CGroup: /system.slice/docker.service
+             ├─    757 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+             ├─   1535 /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 80 -container-ip 172.18.0.3 -container-port 80 -use-listen-fd
+             ├─   1541 /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 80 -container-ip 172.18.0.3 -container-port 80 -use-listen-fd
+             ├─   1546 /usr/bin/docker-proxy -proto tcp -host-ip 0.0.0.0 -host-port 443 -container-ip 172.18.0.3 -container-port 443 -use-listen-fd
+             ├─   1555 /usr/bin/docker-proxy -proto tcp -host-ip :: -host-port 443 -container-ip 172.18.0.3 -container-port 443 -use-listen-fd
+             ├─   1561 /usr/bin/docker-proxy -proto udp -host-ip 0.0.0.0 -host-port 443 -container-ip 172.18.0.3 -container-port 443 -use-listen-fd
+             ├─   1569 /usr/bin/docker-proxy -proto udp -host-ip :: -host-port 443 -container-ip 172.18.0.3 -container-port 443 -use-listen-fd
+             └─1617693 /usr/bin/docker-proxy -proto tcp -host-ip 127.0.0.1 -host-port 18080 -container-ip 172.23.0.2 -container-port 8080 -use-listen-fd
+
+Warning: some journal files were not opened due to insufficient permissions.

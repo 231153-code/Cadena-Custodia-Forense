@@ -1,0 +1,32 @@
+EVIDENCIA 05 - PRUEBA DE RECUPERACION
+Sun Dec 13 08:28:08 UTC 2026
+
+ESTADO ANTES:
+Estado=running Reinicios=0
+
+TERMINANDO PROCESO JAVA CON SIGKILL...
+
+ESPERANDO RECUPERACION AUTOMATICA...
+Intento 1: Estado=running Reinicios=1 Salud=starting
+Intento 2: Estado=running Reinicios=1 Salud=starting
+Intento 3: Estado=running Reinicios=1 Salud=starting
+Intento 4: Estado=running Reinicios=1 Salud=starting
+Intento 5: Estado=running Reinicios=1 Salud=starting
+Intento 6: Estado=running Reinicios=1 Salud=starting
+Intento 7: Estado=running Reinicios=1 Salud=starting
+Intento 8: Estado=running Reinicios=1 Salud=starting
+Intento 9: Estado=running Reinicios=1 Salud=starting
+Intento 10: Estado=running Reinicios=1 Salud=starting
+Intento 11: Estado=running Reinicios=1 Salud=starting
+Intento 12: Estado=running Reinicios=1 Salud=starting
+Intento 13: Estado=running Reinicios=1 Salud=starting
+Intento 14: Estado=running Reinicios=1 Salud=starting
+Intento 15: Estado=running Reinicios=1 Salud=starting
+Intento 16: Estado=running Reinicios=1 Salud=starting
+Intento 17: Estado=running Reinicios=1 Salud=starting
+Intento 18: Estado=running Reinicios=1 Salud=starting
+Intento 19: Estado=running Reinicios=1 Salud=starting
+Intento 20: Estado=running Reinicios=1 Salud=healthy
+
+RESULTADO FINAL:
+Estado=running Salud=healthy Reinicios=1

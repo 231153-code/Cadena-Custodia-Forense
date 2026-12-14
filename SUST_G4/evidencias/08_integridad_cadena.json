@@ -1,0 +1,20 @@
+{
+  "observations": [
+    {
+      "observation_id": "908e9794-4455-4097-9e1b-89a41af944b5",
+      "previous_sha256": null,
+      "history_sha256": "3d732ac7998c9bd70bba5b470f4b8036820abbc79313a4729150a6df517aba77",
+      "history_event_count": 3,
+      "observed_at": "2026-12-13T07:20:02.130520019Z"
+    },
+    {
+      "observation_id": "a38c00b9-6f25-41ef-9a93-95b4cd9fd1fb",
+      "previous_sha256": "3d732ac7998c9bd70bba5b470f4b8036820abbc79313a4729150a6df517aba77",
+      "history_sha256": "96104b2a96af898ad45c31f3ff93e11cce5b07245db49f70586bb5e8ade3b5f9",
+      "history_event_count": 4,
+      "observed_at": "2026-12-13T07:28:03.274986455Z"
+    }
+  ],
+  "continuity_verified": true,
+  "result": "CADENA CONTINUA"
+}

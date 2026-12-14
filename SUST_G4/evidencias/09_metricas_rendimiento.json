@@ -1,0 +1,21 @@
+{
+  "endpoint": "/api/sust/seguimientos/SUST-2026-MFRF5SR9HGPK",
+  "successful_requests": 10,
+  "http_status": 200,
+  "latencies_ms": [
+    228.31,
+    133.95,
+    125.92,
+    118.96,
+    131.73,
+    154.76,
+    125.42,
+    107.2,
+    106.22,
+    82.34
+  ],
+  "average_ms": 131.48,
+  "minimum_ms": 82.34,
+  "maximum_ms": 228.31,
+  "median_ms": 125.67
+}

@@ -1,0 +1,68 @@
+spring:
+  application:
+    name: sust-cadena-custodia
+  datasource:
+    url: jdbc:sqlite:${SUST_DB_PATH:./sust-cadena-custodia.db}
+    driver-class-name: org.sqlite.JDBC
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:db/schema.sql
+      separator: ";\n\n"
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 11MB
+  lifecycle:
+    timeout-per-shutdown-phase: 20s
+
+server:
+  port: 8080
+  shutdown: graceful
+  error:
+    include-message: never
+    include-exception: false
+    include-stacktrace: never
+
+management:
+  server:
+    address: 127.0.0.1
+    port: 8081
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+
+sust:
+  storage:
+    root: ${SUST_EVIDENCE_PATH:/var/lib/sust-custodia/evidence}
+  security:
+    jwt:
+      secret-base64: ${JWT_SECRET_BASE64:}
+      issuer: sust-cadena-custodia
+      access-token-ttl: ${JWT_ACCESS_TOKEN_TTL:PT15M}
+    cors:
+      allowed-origins: ${CORS_ALLOWED_ORIGINS:}
+  api:
+    max-upload-size-bytes: ${SUST_MAX_UPLOAD_SIZE_BYTES:10485760}
+  integration:
+    base-url: ${SUST_API_BASE_URL:https://jeymi-so-lab.duckdns.org}
+    api-key: ${SUST_API_KEY:}
+    connect-timeout: ${SUST_API_CONNECT_TIMEOUT:PT3S}
+    read-timeout: ${SUST_API_READ_TIMEOUT:PT10S}
+  audit:
+    log-path: ${SUST_AUDIT_LOG_PATH:/var/log/custodia/cadena.log}
+    helper-path: ${SUST_AUDIT_HELPER_PATH:/usr/local/libexec/sust-custodia/append-audit-log}
+  bootstrap-admin:
+    username: ${FIRST_ADMIN_USERNAME:}
+    password: ${FIRST_ADMIN_PASSWORD:}
+    full-name: ${FIRST_ADMIN_FULL_NAME:}
+    email: ${FIRST_ADMIN_EMAIL:}
+  bootstrap-custodian:
+    username: ${FIRST_CUSTODIAN_USERNAME:}
+    password: ${FIRST_CUSTODIAN_PASSWORD:}
+    full-name: ${FIRST_CUSTODIAN_FULL_NAME:}
+    email: ${FIRST_CUSTODIAN_EMAIL:}

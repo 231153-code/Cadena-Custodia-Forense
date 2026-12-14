@@ -1,0 +1,31 @@
+# Secretos y configuracion privada
+.env
+.env.*
+!.env.example
+
+# Respaldos y archivos pesados
+backups/
+respaldo-pre-despliegue-*/
+*.tar
+*.tar.gz
+*.zip
+
+# Archivos generados
+target/
+build/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Sistema y herramientas
+.DS_Store
+.idea/
+.vscode/
+
+# Respaldos internos del codigo
+*.bak
+*.bak-*
+
+# Resultados de pruebas Maven
+**/target/
